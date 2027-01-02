@@ -14,10 +14,10 @@
   <line x1="84" y1="140" x2="728" y2="140" class="grid"/>
   <line x1="84" y1="171" x2="728" y2="171" class="grid"/>
   <line x1="84" y1="202" x2="728" y2="202" class="grid"/>
-  <line x1="84" y1="47" x2="84" y2="202" class="grid"/>
+  <line x1="84" y1="47" x2="84" y2="202" class="grid"/><line x1="112" y1="47" x2="112" y2="202" class="grid"/>
   <text x="48" y="126" class="axis" transform="rotate(-90 48 126)">Contributions</text>
   <text x="390" y="240" class="axis" text-anchor="middle">Days</text>
-  <polyline class="line" points="84.00,47.00"/>
-  <circle cx="84" cy="47" r="3.5" fill="#f6f8fa"/>
-  <text x="84" y="216" class="axis" text-anchor="middle">1</text>
+  <polyline class="line" points="84.00,47.00 112.00,202.00"/>
+  <circle cx="84" cy="47" r="3.5" fill="#f6f8fa"/><circle cx="112" cy="202" r="2.8" fill="#c9d1d9"/>
+  <text x="84" y="216" class="axis" text-anchor="middle">1</text><text x="112" y="216" class="axis" text-anchor="middle">2</text>
 </svg>
